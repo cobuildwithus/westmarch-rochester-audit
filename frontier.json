@@ -1,0 +1,12 @@
+{
+  "slug": "rochester-audit",
+  "nodeId": "rochester-audit",
+  "title": "Rochester spending audit",
+  "shortLabel": "Rochester audit",
+  "question": "Where does Rochester's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-rochester-audit",
+  "benchmarkToolsSha": null
+}
